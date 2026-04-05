@@ -1,0 +1,13 @@
+{
+  "name": "journeybay",
+  "version": "1.0.0",
+  "description": "AI Travel Planner — plan trips, generate itineraries, discover places, and chat with a travel assistant",
+  "mcpServers": {
+    "journeybay": {
+      "httpUrl": "https://mcp.journeybay.co/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
